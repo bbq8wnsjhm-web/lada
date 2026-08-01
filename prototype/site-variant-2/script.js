@@ -3,6 +3,7 @@ const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matc
 
 collections.forEach((collection) => {
   const rail = collection.querySelector(".product-rail");
+  const catalogUrl = collection.dataset.catalog;
   const products = [...collection.querySelectorAll(".product")];
   const preview = collection.querySelector(".product-preview__image");
   const caption = collection.querySelector("figcaption");
@@ -60,7 +61,7 @@ collections.forEach((collection) => {
 
     slideshowProduct = product;
     let slideIndex = 0;
-    const interval = Math.max(1200, Number(product.dataset.slideInterval) || 2000);
+    const interval = Math.max(300, Number(product.dataset.slideInterval) || 300);
 
     const advance = () => {
       if (activeProduct !== product || slideshowProduct !== product) {
@@ -138,5 +139,30 @@ collections.forEach((collection) => {
     nextProduct.scrollIntoView({ behavior: "smooth", block: "center" });
   });
 
+  const openCatalog = (newTab = false) => {
+    if (!catalogUrl) {
+      return;
+    }
+
+    if (newTab) {
+      window.open(catalogUrl, "_blank", "noopener");
+      return;
+    }
+
+    window.location.assign(catalogUrl);
+  };
+
+  collection.addEventListener("click", (event) => {
+    openCatalog(event.ctrlKey || event.metaKey || event.shiftKey);
+  });
+
+  collection.addEventListener("keydown", (event) => {
+    if (event.target !== collection || (event.key !== "Enter" && event.key !== " ")) {
+      return;
+    }
+
+    event.preventDefault();
+    openCatalog();
+  });
   showProduct(activeProduct, true, true);
 });
