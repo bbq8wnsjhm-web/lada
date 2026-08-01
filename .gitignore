@@ -34,6 +34,15 @@ prototype/kinetic-type/*
 !prototype/kinetic-type/script.js
 !prototype/.gitkeep
 !prototype/kinetic-type/.gitkeep
+!prototype/site-variant-2/
+prototype/site-variant-2/*
+!prototype/site-variant-2/index.html
+!prototype/site-variant-2/styles.css
+!prototype/site-variant-2/script.js
+!prototype/site-variant-2/README.md
+!prototype/site-variant-2/assets/
+prototype/site-variant-2/assets/*
+!prototype/site-variant-2/assets/*.png
 
 # Keep skeleton folders only
 !assets/
