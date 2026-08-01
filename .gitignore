@@ -43,6 +43,8 @@ prototype/site-variant-2/*
 !prototype/site-variant-2/assets/
 prototype/site-variant-2/assets/*
 !prototype/site-variant-2/assets/*.png
+!prototype/site-variant-2/assets/*.jpg
+!prototype/site-variant-2/assets/*.webp
 
 # Keep skeleton folders only
 !assets/

@@ -159,7 +159,7 @@ button {
   object-position: center;
   opacity: 1;
   transform: scale(1);
-  transition: opacity 150ms ease, transform 220ms ease;
+  transition: opacity 300ms ease, transform 360ms ease;
 }
 
 .product-preview__image--cover {
