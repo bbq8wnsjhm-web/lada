@@ -14,6 +14,7 @@
 docs/*
 !docs/PROJECT_CONTEXT.md
 !docs/WORKSPACE_MAP.md
+!docs/collection-upload-review.md
 !docs/README.md
 !docs/.gitkeep
 
@@ -79,6 +80,8 @@ assets/working/*
 !archive/
 archive/*
 !archive/.gitkeep
+!archive/site-december-2026-12-18/
+!archive/site-december-2026-12-18/**
 !assets/catalog/new/
 assets/catalog/new/*
 !assets/catalog/new/*.png

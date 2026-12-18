@@ -1,0 +1,311 @@
+{
+  "created": "2026-12-18",
+  "entry": "prototype/site-december/index.html",
+  "files": [
+    {
+      "path": "assets/catalog/earrings/er-01-1.png",
+      "bytes": 1637713,
+      "sha256": "5dd422dc0fda3008a97f472fe566f42d28b97621027f65077c2cc8d072daba7e"
+    },
+    {
+      "path": "assets/catalog/earrings/er-01-2.png",
+      "bytes": 554234,
+      "sha256": "7dbef057beb5429d342e779b1931a26ed7b569cda3f93bdcfa660af14416e436"
+    },
+    {
+      "path": "assets/catalog/ginger/gj-01-1.png",
+      "bytes": 140363,
+      "sha256": "4db16912f8e6d231c19110ce66dc1a61d133ccd3f9032a34405f21d3cc128a99"
+    },
+    {
+      "path": "assets/catalog/ginger/gj-01-2.png",
+      "bytes": 143949,
+      "sha256": "a4bfc9bb1476c36757551b6685986a0778b97413f15203e970b10f1a9eb024d7"
+    },
+    {
+      "path": "assets/catalog/ginger/gj-02-1.png",
+      "bytes": 145802,
+      "sha256": "669614821acbd37387d6e195848069100573bea9a54d9e5fb5bf369ea626e6b6"
+    },
+    {
+      "path": "assets/catalog/ginger/gj-02-2.png",
+      "bytes": 135562,
+      "sha256": "036e289b0d0fea4d74d1cf324ae2b3555184bc8ae66b69f88254ebc52d83b726"
+    },
+    {
+      "path": "assets/catalog/ginger/gj-03-1.png",
+      "bytes": 117586,
+      "sha256": "7ca27271cefc3343f7ff745c188f7a6004dc2bb6d192ff0b9029b58c80116997"
+    },
+    {
+      "path": "assets/catalog/ginger/gj-03-2.png",
+      "bytes": 124399,
+      "sha256": "395b933598df4affcd39f68f82fab4e6835606a117ce0bbc326ae8817545dc19"
+    },
+    {
+      "path": "assets/catalog/ginger/gj-04-1.png",
+      "bytes": 160143,
+      "sha256": "cc69949009e6ef3b49e113cde148a3fc45cc06e7d59d81f0621723658fe5e299"
+    },
+    {
+      "path": "assets/catalog/ginger/gj-04-2.png",
+      "bytes": 149500,
+      "sha256": "8471428ac19f25949caae373ec00b09ef8fdb9628bb6f73945a5e28b1630629f"
+    },
+    {
+      "path": "assets/catalog/ginger/gj-04-3.png",
+      "bytes": 177875,
+      "sha256": "96edd867d109116134fd73c72aed0c72f06436f7a6bd0c7eef0340ab8c2f1104"
+    },
+    {
+      "path": "assets/catalog/ginger/gj-04-4.png",
+      "bytes": 151260,
+      "sha256": "206462c4c9927d128c78337e3904c2707901614a70adb8e6690592dc6ab2d326"
+    },
+    {
+      "path": "assets/catalog/ginger/gj-05-1.png",
+      "bytes": 130113,
+      "sha256": "88ff274d2e9c9ace02e28c9cbcec6a5286c3fb4cfd13904a08e4ca5e62ad4f7e"
+    },
+    {
+      "path": "assets/catalog/ginger/gj-05-2.png",
+      "bytes": 114028,
+      "sha256": "6a659f20d885ead3dfd3049feee76199f2bf3b11a6fcbecce111f5bd90ac6ca7"
+    },
+    {
+      "path": "assets/catalog/new/nw-01-1.png",
+      "bytes": 171733,
+      "sha256": "214d754b627b3b390c782f4b7464ede4c23d76def57099db6357bb6c4d5cdbab"
+    },
+    {
+      "path": "assets/catalog/new/nw-02-1.png",
+      "bytes": 106336,
+      "sha256": "16768c14c6292e23db4106a7ca8d75b8f54e5d06c4562771e3e69bb0460bd28b"
+    },
+    {
+      "path": "assets/catalog/new/nw-03-1.png",
+      "bytes": 105042,
+      "sha256": "39939c229afdd6ced89ba478889643fd4cc68829a5b29991cb6edb1cd00155b8"
+    },
+    {
+      "path": "assets/catalog/new/nw-04-1.png",
+      "bytes": 122859,
+      "sha256": "4cdc214745afd094ebf51a991d8a03bff636443fe1c9016f2801dda57996001a"
+    },
+    {
+      "path": "assets/catalog/new/nw-gallery-1.jpg",
+      "bytes": 5879839,
+      "sha256": "0ee05adcfdeb2fc04e9e9be223150f0367a252ce055f116bbbccbb49bbfda320"
+    },
+    {
+      "path": "assets/catalog/nurofen/nf-01-1.png",
+      "bytes": 191744,
+      "sha256": "9cd430ad159c41ad4a9e0276fc69854371e485f483c3b1ddf16e1128451a9480"
+    },
+    {
+      "path": "assets/catalog/nurofen/nf-01-2.png",
+      "bytes": 128965,
+      "sha256": "f30abd12a43e3b037d142f46c90439e07f69a9c56ec526c46bce14a49b563d35"
+    },
+    {
+      "path": "assets/catalog/nurofen/nf-02-1.png",
+      "bytes": 117970,
+      "sha256": "976e79fdb3eb3522988337b2ba32ad55feaf37374c045bcbbba765d7b0ed8c0f"
+    },
+    {
+      "path": "assets/catalog/nurofen/nf-02-2.png",
+      "bytes": 117243,
+      "sha256": "699e206dd1e7d996f29a5643c4cd73736de1bd36fb5990a208b0a60c26c86da9"
+    },
+    {
+      "path": "assets/catalog/pilim/pl-01-1.png",
+      "bytes": 1432467,
+      "sha256": "9c72fd5ff27b6a66506e1cbf7b4a15d6275fb6f30d56a694f028ef2905534eb8"
+    },
+    {
+      "path": "assets/catalog/pilim/pl-01-2.png",
+      "bytes": 948295,
+      "sha256": "7e07d2ef737d19772cb6428074e237075fbdd68f8052962a1ccb5d8de3332be4"
+    },
+    {
+      "path": "assets/catalog/pilim/pl-01-3.png",
+      "bytes": 1999957,
+      "sha256": "69cbcc5c424e589a10410369b63ff209f9054ed18811e06d86d34ec02cddd9f7"
+    },
+    {
+      "path": "assets/catalog/rings/rg-01-1.png",
+      "bytes": 808765,
+      "sha256": "a1da7c7887c50d06aa6365c3a0f9aecfcaf638248a02b27f4b35e40e88943149"
+    },
+    {
+      "path": "assets/catalog/rings/rg-01-2.png",
+      "bytes": 700088,
+      "sha256": "96209661ef79b1b16d52517f0aefc4d03d6f335633c5c5151ee812c699333497"
+    },
+    {
+      "path": "assets/media/home-background.png",
+      "bytes": 1860602,
+      "sha256": "1c594670f94feb300192f96d5ea5017c444a798d36bfcb8707f89638ffdc6030"
+    },
+    {
+      "path": "assets/media/site-background.png",
+      "bytes": 939136,
+      "sha256": "aebecb19667c0425af654f6452eecf5a2bcd32ad525ed2aaced8d0b3af95581b"
+    },
+    {
+      "path": "assets/media/site-logo.png",
+      "bytes": 214003,
+      "sha256": "cb7311b13eb252ff6d116ec20916d06a935a91b993e7ac1395829afbda9084ba"
+    },
+    {
+      "path": "catalog.html",
+      "bytes": 3205,
+      "sha256": "83eab152a3d4518e14186dd5a3ace3d02ffa76f421e26c24b19a632954014e58"
+    },
+    {
+      "path": "home.css",
+      "bytes": 2690,
+      "sha256": "347bedb3e085e742a66b0af5118fdb12a076f73fd9a7d1bc77e52fae17d69220"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1949,
+      "sha256": "0f68b34db5b830b50fb09b17366e510c9448a744979e358533c4c79409938ecf"
+    },
+    {
+      "path": "products.js",
+      "bytes": 8740,
+      "sha256": "6ab8058fbda3b9702c93ef4b9dc53dd0ad67d62f5b1f375db88114db74c2c81a"
+    },
+    {
+      "path": "prototype/site-december/app.js",
+      "bytes": 11592,
+      "sha256": "7bfbecee10c5d85fa453acab3295aab171ce72a97c9056c554468c00855bc6d6"
+    },
+    {
+      "path": "prototype/site-december/index.html",
+      "bytes": 10445,
+      "sha256": "da6a796218a7a99a5960aceff915ad1e064642116fb03bc70a11696c68a7d218"
+    },
+    {
+      "path": "prototype/site-december/PRODUCT_NAMES.md",
+      "bytes": 2049,
+      "sha256": "1f55e45781c382103ffd144332c8ad366946e45ac90235294882171f854f778d"
+    },
+    {
+      "path": "prototype/site-december/README.md",
+      "bytes": 3504,
+      "sha256": "869ceb8dd50dae557bbba4ecc6332724c74e413e7bb2525aaf17589c4a0f5abd"
+    },
+    {
+      "path": "prototype/site-december/script.js",
+      "bytes": 6354,
+      "sha256": "0b70379f4638076ca599ba19cc7d30716c208a05f3567b0724625eacf3c919dc"
+    },
+    {
+      "path": "prototype/site-december/styles.css",
+      "bytes": 10305,
+      "sha256": "c6aaf68d3645b5b652009112dc5924d089d9814837f38fc31b4f1b9a891663f0"
+    },
+    {
+      "path": "prototype/site-variant-2/assets/ginger-chrome.png",
+      "bytes": 966980,
+      "sha256": "145d15120271ff0a4453b8ba5ba94c32d50f6dc89f0e2524e57c60b8ec182bb7"
+    },
+    {
+      "path": "prototype/site-variant-2/assets/ginger-contrast.png",
+      "bytes": 365756,
+      "sha256": "cd9aa0901af068c849ee7171d626ced5aeb011a347951d2c4a6ad4d277395322"
+    },
+    {
+      "path": "prototype/site-variant-2/assets/jewelry-contrast.png",
+      "bytes": 534605,
+      "sha256": "f054e6d72fbe1c1d7c20e9dd0d58e7b3a8a8f45df16ae0c2b1e161c87a4dbe60"
+    },
+    {
+      "path": "prototype/site-variant-2/assets/jewelry-earrings-01.png",
+      "bytes": 1210086,
+      "sha256": "0d2b43b6f914f054bc14dd14abb14bb7cc4e6a82859da3fe5e628ce8e6765035"
+    },
+    {
+      "path": "prototype/site-variant-2/assets/jewelry-earrings-02.jpg",
+      "bytes": 303894,
+      "sha256": "d6acaaa1592c01821d1ad87e4692eb469ae56619f629d7675c44a09a979e59b0"
+    },
+    {
+      "path": "prototype/site-variant-2/assets/jewelry-earrings-03.jpg",
+      "bytes": 171647,
+      "sha256": "364c7c60ad003f39cda0e7192f0ff1f91fa9ceb882f4a164b9c7dfcb1b94a256"
+    },
+    {
+      "path": "prototype/site-variant-2/assets/jewelry-earrings-04.jpg",
+      "bytes": 199840,
+      "sha256": "d6151c244dad83d04451ffc55d447829525d07ce792f7768ae5266fd1fab4627"
+    },
+    {
+      "path": "prototype/site-variant-2/assets/jewelry-earrings-05.png",
+      "bytes": 702398,
+      "sha256": "e475bb385e345d879f2d9c613a2b968a7b6d8e76a619560d3d866e34eae6cb6b"
+    },
+    {
+      "path": "prototype/site-variant-2/assets/jewelry-earrings-06.png",
+      "bytes": 178494,
+      "sha256": "5377fa7ebea648bd2d65e73a8bf274d1aef4a41a485c40db19d17fbaabf6198d"
+    },
+    {
+      "path": "prototype/site-variant-2/assets/nurofen-contrast.png",
+      "bytes": 19150,
+      "sha256": "40d65056a14e760ad5adacb8124d5e2e5f0ed305a6acf4990bc7686008e49be9"
+    },
+    {
+      "path": "prototype/site-variant-2/assets/nurofen-ring-01.png",
+      "bytes": 169022,
+      "sha256": "40340f09843be1418973b60275eb6f6283380fd7c8ea4e2eab74fba28dcb2a64"
+    },
+    {
+      "path": "prototype/site-variant-2/assets/nurofen-ring-02.png",
+      "bytes": 116271,
+      "sha256": "b626e73af2c6f4375123599746aa0db413b371f16f9882bdc9a6d687d4b1ba4a"
+    },
+    {
+      "path": "prototype/site-variant-2/assets/nurofen-ring-03.webp",
+      "bytes": 349200,
+      "sha256": "19712b49ddfc35fb59e90d98ad37fa0901729c53d1b7af1a7fa5f06044406a72"
+    },
+    {
+      "path": "prototype/site-variant-2/assets/nurofen-ring-04.jpg",
+      "bytes": 166820,
+      "sha256": "56f5c3da758452b3fcc6089203cb302357d3e51de8f814bdc0e4bbdb05739f92"
+    },
+    {
+      "path": "prototype/site-variant-2/assets/nurofen-ring-05.png",
+      "bytes": 6925,
+      "sha256": "99f5c5181e86b759e52480b30ff126b16cef38a1d8983298dc7e53c006b1f8bd"
+    },
+    {
+      "path": "prototype/site-variant-2/index.html",
+      "bytes": 10374,
+      "sha256": "296fb10b46d7fff762b1ba2fd3f400516316e421408b1dad662d2228b96e2884"
+    },
+    {
+      "path": "prototype/site-variant-2/script.js",
+      "bytes": 7301,
+      "sha256": "74a1c9434432fec8b808d844ead133103405e1e3bf44f6b265dab2f9fc872ac5"
+    },
+    {
+      "path": "prototype/site-variant-2/styles.css",
+      "bytes": 6651,
+      "sha256": "ee9fa65fbf7d2ef92067d0404cc519cc21688537e1dc441bbb8bbd23056dc79b"
+    },
+    {
+      "path": "script.js",
+      "bytes": 9528,
+      "sha256": "a7745300b517c594f2c88e4d7451f8c7a3e52b0338e41322e6ae7105bf484cd4"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 8969,
+      "sha256": "2a9311730a49f7ed02604b454fb71953e58e59b1e0e310d2d56e1fde82cb3ed9"
+    }
+  ]
+}
