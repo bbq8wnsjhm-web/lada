@@ -34,7 +34,7 @@ function returnHome(e) {
   window.scrollTo({top:0, behavior:"instant"});
 }
 function showDialog(dialog) {
-  if (dialog !== productDialog && !dialog.querySelector(".dialog-header")) {
+  if (!dialog.querySelector(".dialog-header")) {
     const header = document.createElement("header");
     header.className = "dialog-header";
     const brand = document.querySelector(".site-header .site-brand").cloneNode(true);
@@ -53,7 +53,37 @@ const infoDialog = makeDialog("info-dialog", "информация");
 function openItem(button) { openProduct(itemForButton(button)); }
 function openProduct(item) {
   if(!item) return;
-  productDialog.innerHTML = `${closeMarkup}<div class="product-layout"><div class="item-gallery"><img src="${item.image}" alt="${item.label}"><div class="gallery-thumbs">${item.images.map((src,i)=>`<button data-photo="${i}" aria-label="Ракурс ${i+1}" aria-pressed="${i===0}"><img src="${src}" alt=""></button>`).join("")}</div></div><div class="item-info"><button class="text-link" data-item-catalog>${collectionNames[item.collection]} ↗</button><h1>${item.label}</h1><p class="item-material">${item.material || "серебро"}</p><p class="item-price">${priceText(item.price)}</p>${item.description ? `<p>${item.description}</p>` : ""}<form>${item.ring ? "" : '<label for="item-size">параметры изделия</label>'}${item.ring ? '<div class="size-picker"><input id="item-size" name="size" type="text" placeholder="размер" readonly role="spinbutton" aria-valuemin="14" aria-valuemax="21" aria-label="размер кольца" aria-required="true"><div class="size-picker__arrows"><button type="button" data-size-step="1" aria-label="увеличить размер">▴</button><button type="button" data-size-step="-1" aria-label="уменьшить размер">▾</button></div></div><details><summary>как узнать свой размер</summary><p>измерьте внутренний диаметр подходящего кольца в миллиметрах. для точного подбора примерьте кольцемер у ювелира. доступность размера уточним.</p></details>' : item.sizeOnRequest ? '<input id="item-size" name="size" type="text" maxlength="80" placeholder="s / m или уточнить">' : '<p>размер и посадку согласуем перед заказом.</p>'}${item.sizeOnRequest ? '<p class="fine">наличие и размер уточняются. желаемый размер не означает, что изделие есть в наличии.</p>' : ""}<p class="form-error" role="alert"></p><button class="primary" type="submit">заказать</button><p class="fine">заявка без оплаты · цену и параметры подтвердим</p></form><details><summary>материалы и уход</summary><p>${"материал: " + (item.material || "серебро") + ". рекомендации по уходу уточним при согласовании заявки."}</p></details><button class="text-link back" data-close>← назад</button></div></div>`;
+  const sizeOptions = item.ring
+    ? `<label for="item-size">ваш размер кольца</label>
+       <div class="size-picker"><input id="item-size" name="size" type="text" placeholder="размер" readonly role="spinbutton" aria-valuemin="14" aria-valuemax="21" aria-label="размер кольца" aria-required="true"><div class="size-picker__arrows"><button type="button" data-size-step="1" aria-label="увеличить размер">▴</button><button type="button" data-size-step="-1" aria-label="уменьшить размер">▾</button></div></div>
+       <details><summary>как узнать свой размер</summary><p>измерьте внутренний диаметр подходящего кольца в миллиметрах. для точного подбора примерьте кольцемер у ювелира. доступность размера уточним.</p></details>`
+    : item.sizeOnRequest
+      ? '<label for="item-size">ваш размер браслета</label><input id="item-size" name="size" type="text" maxlength="80" placeholder="s / m или уточнить">'
+      : '';
+  productDialog.innerHTML = `${closeMarkup}
+    <div class="product-layout">
+      <div class="item-gallery">
+        <img src="${item.image}" alt="${item.label}">
+        <div class="gallery-thumbs">${item.images.map((src,i)=>`<button data-photo="${i}" aria-label="Ракурс ${i+1}" aria-pressed="${i===0}"><img src="${src}" alt=""></button>`).join("")}</div>
+      </div>
+      <div class="item-info">
+        <button class="text-link" data-item-catalog>${collectionNames[item.collection]} ↗</button>
+        <h1>${item.label}</h1>
+        <p class="item-material">${item.material || "серебро"}</p>
+        <p class="item-price">${priceText(item.price)}</p>
+        <form>
+          <div class="item-options">${sizeOptions}</div>
+          <p class="form-error" role="alert"></p>
+          <button class="primary" type="submit">заказать</button>
+        </form>
+        <details class="item-extra"><summary>об изделии и заказе</summary>
+          ${item.description ? `<p>${item.description}</p>` : ""}
+          <p>материал: ${item.material || "серебро"}. рекомендации по уходу уточним при согласовании заявки.</p>
+          <p>наличие и размер уточняются. желаемый размер не означает, что изделие есть в наличии.</p>
+          <p>заявка без оплаты · цену и параметры подтвердим.</p>
+        </details>
+      </div>
+    </div>`;
   const mainImage = productDialog.querySelector(".item-gallery > img");
   let photoIndex = 0;
   function selectPhoto(index) { photoIndex=(index+item.images.length)%item.images.length; mainImage.src=item.images[photoIndex]; productDialog.querySelectorAll("[data-photo]").forEach((b,i)=>b.setAttribute("aria-pressed",i===photoIndex)); }
@@ -88,25 +118,11 @@ function openProduct(item) {
   }
   form.onsubmit=e=>{e.preventDefault();if(item.ring && !form.elements.size.value){form.querySelector(".form-error").textContent="выберите размер кольца";form.elements.size.setAttribute("aria-invalid","true");form.elements.size.focus();return;}if(!form.reportValidity())return;cart.push({id:item.id,size:item.ring?form.elements.size.value.replace(",", "."):item.sizeOnRequest?(form.elements.size.value.trim()||"уточнить"):"уточнить"});saveCart();productDialog.close();openCartView();};
   showDialog(productDialog);
-  fitProduct();
+  productDialog.scrollTop = 0;
+  // Начальный фокус на окне, а не рамка вокруг логотипа.
+  productDialog.tabIndex = -1;
+  productDialog.focus({preventScroll:true});
 }
-function fitProduct() {
-  const layout = productDialog.querySelector(".product-layout");
-  if (!productDialog.open || !layout) return;
-  const style = getComputedStyle(productDialog);
-  const available = productDialog.clientHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom);
-  const scale = Math.min(1, available / layout.scrollHeight);
-  layout.style.transform = `scale(${scale})`;
-}
-const productResize = new ResizeObserver(fitProduct);
-productResize.observe(productDialog);
-new MutationObserver(() => {
-  const layout = productDialog.querySelector(".product-layout");
-  if (layout) productResize.observe(layout);
-  fitProduct();
-}).observe(productDialog, {childList:true, subtree:true, characterData:true});
-productDialog.addEventListener("toggle", fitProduct, true);
-window.addEventListener("resize", fitProduct);
 function openCatalogView(collection="all") {
   catalogDialog.innerHTML=`<header class="dialog-header catalog-header"><a class="site-brand" href="#top">kruzhilinajewellery</a><nav aria-label="навигация каталога"><button data-catalog-info="about">абаут</button><button data-catalog-info="delivery">доставка</button><button data-catalog-cart>корзина</button></nav></header><div class="catalog-toolbar"><div class="filters"><nav aria-label="коллекции">${["all","ginger","jewelry","nurofen","kruzhevo"].map(key=>`<button data-filter="${key}" aria-pressed="${collection===key}">${key === "ginger" ? "джинжер" : collectionNames[key]||"все"}</button>`).join("")}</nav><label hidden>тип изделия <select><option value="all">все</option>${[...new Set(items.map(i=>i.kind))].map(kind=>`<option>${kind}</option>`).join("")}</select></label></div></div><div class="catalog-grid"></div>`;
   catalogDialog.querySelector(".site-brand").onclick=returnHome;
