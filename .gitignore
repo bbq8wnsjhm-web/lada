@@ -91,3 +91,15 @@ assets/catalog/new/*
 !catalog.html
 !home.css
 !assets/media/home-background.png
+
+# Selected December site and prepared collection; originals stay local.
+!prototype/site-december/
+!prototype/site-december/*.html
+!prototype/site-december/*.js
+!prototype/site-december/*.css
+!prototype/site-december/*.md
+!assets/catalog/kruzhevo/
+!assets/catalog/kruzhevo/*.webp
+!assets/catalog/kruzhevo/*.jpg
+!docs/kruzhevo-launch-review.md
+!scripts/check_kruzhevo.cjs
